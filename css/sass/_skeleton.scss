@@ -15,6 +15,7 @@
     $tablet-width: 740px;
     $mobile-portrait-width: 360px;
     $mobile-landscape-width: 540px;
+    $big-width: 1200px;
 
     $num-columns: 16;
     $margin: 10px;
@@ -40,6 +41,9 @@
             height: 0;
             clear: both;
             visibility: hidden; }
+
+        @media only screen and (min-width: 1280px) {
+            width: $big-width; }
 
         @media only screen and (min-width: 768px) and (max-width: 999px) {
             width: $tablet-width; }
@@ -69,6 +73,9 @@
         @include column;
         width: skeleton-column-width($num, $base-width);
 
+        @media only screen and (min-width: 1280px) {
+            width: skeleton-column-width($num, $big-width); }
+
         @media only screen and (min-width: 768px) and (max-width: 999px) {
             width: skeleton-column-width($num, $tablet-width); }
 
@@ -82,6 +89,9 @@
         @include column;
         width: skeleton-third-width($num, $base-width);
 
+        @media only screen and (min-width: 1280px) {
+            width: skeleton-third-width($num, $big-width); }
+
         @media only screen and (min-width: 768px) and (max-width: 999px) {
             width: skeleton-third-width($num, $tablet-width); }
 
@@ -94,6 +104,9 @@
     @mixin offset($num: 1) {
         $offset: 2 * $margin;
         padding-left: skeleton-column-width($num, $base-width) + $offset;
+
+        @media only screen and (min-width: 1280px) {
+            width: skeleton-column-width($num, $big-width) + $offset; }
 
         @media only screen and (min-width: 768px) and (max-width: 999px) {
             padding-left: skeleton-column-width($num, $tablet-width) + $offset; }

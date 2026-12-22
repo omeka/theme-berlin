@@ -353,8 +353,8 @@ template {
 }
 
 body {
-  font: 12px Helvetica, Arial, sans-serif;
-  line-height: 18px;
+  font: 14px Helvetica, Arial, sans-serif;
+  line-height: 1.5;
   color: #333;
   background: #fff;
 }
@@ -531,6 +531,11 @@ header:after {
   clear: both;
   visibility: hidden;
 }
+@media only screen and (min-width: 1280px) {
+  header {
+    width: 1200px;
+  }
+}
 @media only screen and (min-width: 768px) and (max-width: 999px) {
   header {
     width: 740px;
@@ -560,6 +565,11 @@ header:after {
   height: 0;
   clear: both;
   visibility: hidden;
+}
+@media only screen and (min-width: 1280px) {
+  #header-image {
+    width: 1200px;
+  }
 }
 @media only screen and (min-width: 768px) and (max-width: 999px) {
   #header-image {
@@ -772,6 +782,11 @@ header:after {
   height: 0;
   clear: both;
   visibility: hidden;
+}
+@media only screen and (min-width: 1280px) {
+  #primary-nav {
+    width: 1200px;
+  }
 }
 @media only screen and (min-width: 768px) and (max-width: 999px) {
   #primary-nav {
@@ -1005,6 +1020,11 @@ header:after {
   clear: both;
   visibility: hidden;
 }
+@media only screen and (min-width: 1280px) {
+  #content {
+    width: 1200px;
+  }
+}
 @media only screen and (min-width: 768px) and (max-width: 999px) {
   #content {
     width: 740px;
@@ -1079,6 +1099,11 @@ nav + .exhibit {
     margin: 0;
   }
 }
+@media only screen and (min-width: 1280px) {
+  #home #primary {
+    width: 580px;
+  }
+}
 @media only screen and (min-width: 768px) and (max-width: 999px) {
   #home #primary {
     width: 350px;
@@ -1107,6 +1132,11 @@ nav + .exhibit {
 @media only screen and (max-width: 767px) {
   #home #secondary {
     margin: 0;
+  }
+}
+@media only screen and (min-width: 1280px) {
+  #home #secondary {
+    width: 580px;
   }
 }
 @media only screen and (min-width: 768px) and (max-width: 999px) {
@@ -1198,6 +1228,11 @@ nav + .exhibit {
   height: 0;
   clear: both;
   visibility: hidden;
+}
+@media only screen and (min-width: 1280px) {
+  .items #content {
+    width: 1200px;
+  }
 }
 @media only screen and (min-width: 768px) and (max-width: 999px) {
   .items #content {
@@ -1311,6 +1346,12 @@ ul.title-list {
     margin: 0;
   }
 }
+@media only screen and (min-width: 1280px) {
+  .browse .record h2,
+.browse .record h3 {
+    width: 280px;
+  }
+}
 @media only screen and (min-width: 768px) and (max-width: 999px) {
   .browse .record h2,
 .browse .record h3 {
@@ -1344,6 +1385,11 @@ ul.title-list {
 @media only screen and (max-width: 767px) {
   .browse .record .image {
     margin: 0;
+  }
+}
+@media only screen and (min-width: 1280px) {
+  .browse .record .image {
+    width: 205px;
   }
 }
 @media only screen and (min-width: 768px) and (max-width: 999px) {
@@ -1484,6 +1530,11 @@ ul.title-list {
     margin: 0;
   }
 }
+@media only screen and (min-width: 1280px) {
+  .browse .record-meta {
+    width: 880px;
+  }
+}
 @media only screen and (min-width: 768px) and (max-width: 999px) {
   .browse .record-meta {
     width: 535px;
@@ -1515,6 +1566,11 @@ ul.title-list {
 @media only screen and (max-width: 767px) {
   .browse .item-meta > div {
     margin: 0;
+  }
+}
+@media only screen and (min-width: 1280px) {
+  .browse .item-meta > div {
+    width: 580px;
   }
 }
 @media only screen and (min-width: 768px) and (max-width: 999px) {
@@ -1772,6 +1828,11 @@ footer:after {
   clear: both;
   visibility: hidden;
 }
+@media only screen and (min-width: 1280px) {
+  footer {
+    width: 1200px;
+  }
+}
 @media only screen and (min-width: 768px) and (max-width: 999px) {
   footer {
     width: 740px;
@@ -1923,6 +1984,14 @@ footer nav + p {
     margin: 0;
   }
 }
+@media only screen and (min-width: 1280px) {
+  .exhibits #content > h1:first-of-type,
+#exhibit-blocks,
+#exhibit-page-navigation,
+.exhibits.summary #primary {
+    width: 880px;
+  }
+}
 @media only screen and (min-width: 768px) and (max-width: 999px) {
   .exhibits #content > h1:first-of-type,
 #exhibit-blocks,
@@ -2054,6 +2123,11 @@ footer nav + p {
   /* @group ----- Exhibits/Show ----- */
 
   /* @end */
+}
+@media only screen and (max-width: 768px) and (min-width: 1280px) {
+  #mobile-nav {
+    width: 1200px;
+  }
 }
 @media only screen and (max-width: 768px) and (min-width: 768px) and (max-width: 999px) {
   #mobile-nav {
